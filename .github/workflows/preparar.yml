@@ -1,0 +1,37 @@
+name: Preparar post do dia
+
+on:
+  schedule:
+    - cron: "0 11 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      data:
+        description: "Data do post (AAAA-MM-DD). Deixe vazio para usar a data de hoje."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar bibliotecas
+        run: pip install -r requirements.txt
+      - name: Gerar conteudo, criar slides e avisar no Telegram
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python src/preparar.py --data "${{ github.event.inputs.data }}"
+      - name: Guardar os arquivos gerados
+        run: |
+          git config user.name "agente-radar"
+          git config user.email "agente-radar@users.noreply.github.com"
+          git add conteudo docs
+          git diff --cached --quiet || (git commit -m "Post preparado" && git push)
