@@ -1,0 +1,16 @@
+{
+  "perfil": "@radarcreditob2b",
+  "fuso": "America/Sao_Paulo",
+  "modelo_padrao": "claude-haiku-5-5",
+  "modelo_noticia": "claude-sonnet-5-5",
+  "max_tokens": 3500,
+  "tamanho_slide": [1080, 1350],
+  "cores": {
+    "fundo": "#082841",
+    "fundo_escuro": "#05182A",
+    "destaque": "#D5A11A",
+    "texto": "#FFFFFF",
+    "texto_apoio": "#C9D3DD",
+    "azul": "#2E9BE0"
+  }
+}
