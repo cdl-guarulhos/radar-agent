@@ -1,0 +1,102 @@
+{
+  "formato": "Carrossel",
+  "editoria": "Crédito",
+  "slides": [
+    {
+      "n": 1,
+      "funcao": "capa",
+      "titulo": "Black Friday B2B: vai vender a prazo? Confira antes",
+      "destaque": [
+        "Black Friday B2B"
+      ],
+      "apoio": "Promoção aumenta pedidos. Antes de faturar, vale checar quem está comprando."
+    },
+    {
+      "n": 2,
+      "funcao": "contexto",
+      "titulo": "Vender a prazo na Black Friday exige cuidado",
+      "destaque": [
+        "Vender a prazo"
+      ],
+      "apoio": "Pedidos grandes podem chegar de clientes que você ainda não conhece. A análise de crédito ajuda a reduzir esse risco, mas não o elimina."
+    },
+    {
+      "n": 3,
+      "funcao": "ponto",
+      "titulo": "1. Defina o limite antes da promoção",
+      "destaque": [
+        "limite"
+      ],
+      "apoio": "Decida até quanto aceita vender a prazo para cliente novo e para cliente recorrente. Escreva isso antes do primeiro pedido."
+    },
+    {
+      "n": 4,
+      "funcao": "ponto",
+      "titulo": "2. Consulte o cliente antes de faturar",
+      "destaque": [
+        "Consulte o cliente"
+      ],
+      "apoio": "Use um serviço de análise de crédito para ver a situação do comprador antes de fechar a venda, e não depois da entrega."
+    },
+    {
+      "n": 5,
+      "funcao": "ponto",
+      "titulo": "3. Não decida só pelo tamanho do pedido",
+      "destaque": [
+        "tamanho do pedido"
+      ],
+      "apoio": "Pedido grande de cliente desconhecido merece a mesma checagem de qualquer outra venda a prazo. Valor alto pede mais cuidado, não menos."
+    },
+    {
+      "n": 6,
+      "funcao": "ponto",
+      "titulo": "4. Combine prazo e forma de pagamento por escrito",
+      "destaque": [
+        "por escrito"
+      ],
+      "apoio": "Condições claras de prazo, valor e forma de pagamento evitam dúvidas na cobrança depois da venda."
+    },
+    {
+      "n": 7,
+      "funcao": "resumo",
+      "titulo": "Resumo para não errar na promoção",
+      "destaque": [
+        "Resumo"
+      ],
+      "apoio": "✔ Defina o limite ✔ Consulte antes de faturar ✔ Combine as condições por escrito"
+    },
+    {
+      "n": 8,
+      "funcao": "cta",
+      "titulo": "Vai vender a prazo nesta Black Friday?",
+      "destaque": [
+        "Black Friday"
+      ],
+      "apoio": "Salve este post e envie para quem vende a prazo.",
+      "botao": "COMENTE: CRÉDITO"
+    }
+  ],
+  "roteiro_reel": null,
+  "legenda": "Black Friday chega com muitos pedidos. Mas vender a prazo para quem você não conhece pode virar problema depois da entrega. 📦\n\nAntes de faturar, defina seu limite, consulte o cliente e combine as condições por escrito. A análise de crédito ajuda a reduzir o risco, mas não elimina a chance de inadimplência.\n\nSalve este post e envie para quem vende a prazo. Comente CRÉDITO para saber como funciona a análise.",
+  "hashtags": [
+    "#BlackFriday",
+    "#VendaAPrazo",
+    "#CreditoEmpresarial",
+    "#GestaoFinanceira",
+    "#CDLGuarulhos"
+  ],
+  "comentario_fixado": "Na sua empresa, qual é o maior cuidado antes de vender a prazo: limite, consulta ou condições de pagamento?",
+  "stories": [
+    "Divulgação: publicar um story com a capa do carrossel e o link do post, dizendo 'Antes de vender a prazo na Black Friday, veja estes 4 cuidados'.",
+    "Enquete: 'Você já teve problema com cliente que comprou a prazo?' com as opções Sim, Não e Às vezes.",
+    "Caixa de perguntas: 'Qual dúvida você tem sobre vender a prazo para empresas?'"
+  ],
+  "fontes": [],
+  "alertas": [
+    "precisa_dado: a pauta não trouxe fontes. O carrossel não cita número, estatística ou data de pesquisa. Se quiser incluir dado de inadimplência ou de vendas na Black Friday, é preciso localizar fonte com link e data.",
+    "contexto_spc vazio: o SPC Brasil é citado só de forma genérica, como serviço de análise de crédito. Não há descrição de funcionalidades, preços ou condições. Confirmar com a CDL/SPC antes de detalhar o serviço.",
+    "Título ajustado: o título sugerido 'como consultar um cliente em minutos' promete rapidez que não está em nenhuma fonte. Substituído por um título que o conteúdo cumpre. Aprovar a troca ou fornecer fonte sobre tempo de consulta.",
+    "Data: confirmar se a Black Friday de 2026 cai em 27/11/2026 antes de publicar, já que o post faz referência à data da promoção."
+  ],
+  "aprovacao_necessaria": true
+}
