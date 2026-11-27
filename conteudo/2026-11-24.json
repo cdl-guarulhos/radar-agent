@@ -1,0 +1,75 @@
+{
+  "formato": "Reel",
+  "editoria": "Crédito",
+  "slides": [],
+  "roteiro_reel": [
+    {
+      "tempo": "0-2s",
+      "fala": "Vendeu a prazo e o cliente sumiu? Antes da próxima venda, faça esta checagem.",
+      "texto_na_tela": "Vendeu a prazo e sumiram? Checque antes",
+      "destaque": [
+        "Checque antes"
+      ],
+      "visual": "Vendedor olhando o celular com expressão preocupada, sobre fundo gráfico da marca"
+    },
+    {
+      "tempo": "2-8s",
+      "fala": "Primeiro, confira os dados cadastrais: documento, endereço e telefone. Dado errado dificulta localizar o cliente e cobrar.",
+      "texto_na_tela": "1. Dados cadastrais corretos",
+      "destaque": [
+        "Dados cadastrais corretos"
+      ],
+      "visual": "Ficha cadastral sendo preenchida em um computador"
+    },
+    {
+      "tempo": "8-15s",
+      "fala": "Depois, veja o histórico de compras e pagamentos. Atrasos recorrentes são um sinal de alerta para novas vendas a prazo.",
+      "texto_na_tela": "2. Histórico de pagamentos",
+      "destaque": [
+        "Histórico de pagamentos"
+      ],
+      "visual": "Planilha simples com datas de compra e pagamento"
+    },
+    {
+      "tempo": "15-22s",
+      "fala": "Terceiro, defina um limite por cliente e um prazo máximo. Assim, você não depende só da confiança na hora da venda.",
+      "texto_na_tela": "3. Limite e prazo definidos",
+      "destaque": [
+        "Limite e prazo definidos"
+      ],
+      "visual": "Comerciante anotando valores em um caderno de vendas"
+    },
+    {
+      "tempo": "22-30s",
+      "fala": "Consulta não elimina o risco, mas ajuda a decidir com mais critério. Salve este post e envie para quem vende a prazo.",
+      "texto_na_tela": "Salve e envie para quem vende a prazo",
+      "destaque": [
+        "envie para quem vende a prazo"
+      ],
+      "visual": "Logo da marca com botões de salvar e compartilhar animados"
+    }
+  ],
+  "legenda": "Vendeu a prazo e o cliente sumiu? 😬\n\nAntes de vender de novo, passe por três checagens simples: dados cadastrais corretos, histórico de pagamentos e limite definido por cliente.\n\nNenhuma checagem elimina o risco, mas todas ajudam a decidir com mais critério.\n\nSalve este post e envie para quem vende a prazo!",
+  "hashtags": [
+    "#credito",
+    "#inadimplencia",
+    "#vendaaprazo",
+    "#pequenasempresas",
+    "#cdlguarulhos"
+  ],
+  "comentario_fixado": "Qual dessas três checagens a sua empresa já faz hoje?",
+  "stories": [
+    "Divulgação: publique o Reel e compartilhe nos stories com o link do post ou a figurinha de marcação.",
+    "Enquete: 'Você confere o histórico do cliente antes de vender a prazo?' com opções Sempre, Às vezes e Nunca.",
+    "Caixa de perguntas: 'Qual situação de venda a prazo mais te preocupa hoje?'"
+  ],
+  "fontes": [],
+  "alertas": [
+    "Data do post (24/11/2026) é anterior à data de hoje (27/11/2026). Confirmar se a publicação será reagendada ou se a data deve ser atualizada.",
+    "Pauta sem fontes e sem contexto_spc: o conteúdo é educativo e genérico, sem números, dados de mercado ou funcionalidades do SPC Brasil. Qualquer dado novo exige fonte com link e data.",
+    "CTA sem menção ao SPC Brasil. Se a versão final for post de ponte para o serviço, trocar para 'Comente CRÉDITO' e validar o texto com a CDL e o SPC.",
+    "Revisar a frase 'Nenhuma checagem elimina o risco' e a ausência de promessas de pagamento antes da publicação.",
+    "Tema de crédito e cobrança: conferir se o texto respeita a LGPD e não expõe dados de terceiros."
+  ],
+  "aprovacao_necessaria": true
+}
