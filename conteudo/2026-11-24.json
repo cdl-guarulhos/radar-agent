@@ -1,0 +1,67 @@
+{
+  "formato": "Reel",
+  "editoria": "Crédito",
+  "slides": [],
+  "roteiro_reel": [
+    {
+      "tempo": "0-2s",
+      "fala": "Vendeu a prazo e o cliente sumiu? Antes de vender, confira estes três pontos.",
+      "texto_na_tela": "Vendeu a prazo e o cliente sumiu?",
+      "visual": "Gerente de vendas olhando o celular, com cara de preocupação. Corte rápido para um balcão de loja."
+    },
+    {
+      "tempo": "2-8s",
+      "fala": "Primeiro: cadastro completo. Nome, documento, endereço e telefone atualizados. Dado errado atrasa qualquer cobrança.",
+      "texto_na_tela": "1. Cadastro completo e atualizado",
+      "visual": "Mão preenchendo um formulário. Close no campo de telefone."
+    },
+    {
+      "tempo": "8-15s",
+      "fala": "Segundo: histórico de pagamento. Antes de liberar o prazo, consulte como o cliente pagou contas anteriores. Essa consulta ajuda a reduzir o risco, mas não elimina.",
+      "texto_na_tela": "2. Histórico de pagamento",
+      "visual": "Tela de computador com uma planilha simples ou tela de consulta. Close nas mãos digitando."
+    },
+    {
+      "tempo": "15-22s",
+      "fala": "Terceiro: limite proporcional. Defina um valor máximo de venda a prazo para cada cliente e revise isso periodicamente.",
+      "texto_na_tela": "3. Limite proporcional ao risco",
+      "visual": "Gráfico simples em uma tela com barras crescendo e recuando. Lojista ajustando um valor no caderno."
+    },
+    {
+      "tempo": "22-28s",
+      "fala": "Esses cuidados não eliminam o calote, mas diminuem a chance de surpresa. Quer um checklist completo? Salve este vídeo.",
+      "texto_na_tela": "Checklist: cadastro, histórico e limite",
+      "visual": "Apresentadora olhando para a câmera com um checklist na mão. Ícone de salvar na tela."
+    },
+    {
+      "tempo": "28-32s",
+      "fala": "Envie para quem vende a prazo na sua equipe.",
+      "texto_na_tela": "Envie para quem vende a prazo",
+      "visual": "Tela final com logo do perfil @radarcreditob2b e seta apontando para o botão de compartilhar."
+    }
+  ],
+  "legenda": "Vender a prazo sem critério pode virar prejuízo. 📉\n\nAntes de liberar o pagamento para o cliente, vale checar três pontos: cadastro atualizado, histórico de pagamento e um limite proporcional ao risco.\n\nNenhum cuidado elimina o risco de inadimplência, mas cada um deles ajuda a decidir com mais segurança.\n\nSalve este post e envie para quem vende a prazo na sua empresa.",
+  "hashtags": [
+    "#crédito",
+    "#inadimplência",
+    "#vendaaprazo",
+    "#pequenasempresas",
+    "#financeiro"
+  ],
+  "comentario_fixado": "Qual desses três pontos sua empresa já pratica hoje, e qual ainda falta?",
+  "stories": [
+    "Divulgação: poste o Reel com a imagem de capa 'Vendeu a prazo e o cliente sumiu?' e marque o perfil @radarcreditob2b.",
+    "Enquete: 'Sua empresa consulta o histórico antes de vender a prazo?' com as opções Sim e Ainda não.",
+    "Caixa de perguntas: 'Qual dúvida você tem sobre vender a prazo ou faturado?'"
+  ],
+  "fontes": [],
+  "alertas": [
+    "data_do_post (24/11/2026) é anterior à data de hoje (27/11/2026). Confirme se a publicação deve ser reagendada para uma data futura antes de aprovar.",
+    "fontes vazias: o roteiro é educativo e não cita números, estatísticas ou leis. Se a equipe quiser incluir qualquer dado, ele precisa de fonte com link e data antes de entrar no conteúdo (precisa_dado).",
+    "contexto_spc vazio: o SPC Brasil não foi citado. Se a CDL quiser fazer a ponte para o serviço de análise de crédito, é preciso enviar o contexto aprovado para revisão.",
+    "Tema financeiro sensível: o texto afirma que as práticas ajudam a reduzir o risco e não garantem pagamento. Revise esse ponto com a CDL Guarulhos.",
+    "CTA atual é 'Salve' e 'Envie', sem o comando 'Comente CRÉDITO', pois não é um post de ponte SPC.",
+    "O título sugerido é uma pergunta. O conteúdo responde a ela, mas confirme se a aprovação aceita esse formato de gancho."
+  ],
+  "aprovacao_necessaria": true
+}
