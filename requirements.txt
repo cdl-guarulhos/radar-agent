@@ -1,3 +1,5 @@
 pillow
 anthropic
 requests
+imageio-ffmpeg
+edge-tts

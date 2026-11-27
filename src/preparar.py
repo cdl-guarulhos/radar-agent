@@ -63,11 +63,22 @@ def main():
         imagens = renderizar_post(dados, RAIZ / "docs" / "posts" / data)
         print(f"{len(imagens)} slides criados.")
 
-    mensagem = montar_mensagem(linha, dados, verificar(dados), data)
+    video, legenda_video, extras = None, "", []
+    if dados.get("formato", "").lower() == "reel" and dados.get("roteiro_reel"):
+        try:
+            from video import gerar_video
+            video, com_voz = gerar_video(dados, RAIZ / "docs" / "posts" / data / "reel.mp4")
+            legenda_video = "🎬 Reel pronto" + (" (com voz)." if com_voz else " (sem voz: grave a narração ou publique só com texto e legendas).")
+            print(legenda_video)
+        except Exception as e:
+            extras.append(f"Não consegui montar o vídeo do Reel ({str(e)[:200]}). Use o roteiro acima.")
+            print("Falha ao montar o vídeo:", e)
+
+    mensagem = montar_mensagem(linha, dados, verificar(dados) + extras, data)
     token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if token and chat:
         from avisar import enviar
-        enviar(token, chat, mensagem, imagens)
+        enviar(token, chat, mensagem, imagens, video, legenda_video)
         print("Prévia enviada para o Telegram.")
     else:
         print("Telegram não configurado. Mensagem que seria enviada:\n")

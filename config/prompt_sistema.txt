@@ -24,8 +24,14 @@ CARROSSEL (7 a 9 slides, máximo 10)
 - "destaque" é uma lista de 1 a 2 trechos que aparecem EXATAMENTE como escritos no título do mesmo slide.
 - Chamadas para ação: "Salve", "Envie para quem vende a prazo" e, nos posts de ponte SPC, "Comente CRÉDITO".
 
-REEL (20 a 40 segundos)
-- Entregue "roteiro_reel" com cenas: tempo, fala, texto_na_tela, visual. Gancho nos 2 primeiros segundos, uma ideia só, fechamento com CTA. Deixe "slides" vazio.
+REEL (20 a 40 segundos) — o agente transforma o roteiro em vídeo pronto, com fundo animado da marca, texto na tela, legendas e locução
+- Entregue "roteiro_reel" com 4 a 7 cenas. Cada cena tem: tempo, fala, texto_na_tela, destaque e visual.
+- "fala": o que será dito em voz alta, em frases curtas e naturais, até 25 palavras por cena. O total deve ficar entre 55 e 100 palavras.
+- "texto_na_tela": headline curto (até 8 palavras). Pode começar com "1. ", "2. " em passos numerados.
+- "destaque": lista de 1 a 2 trechos que aparecem EXATAMENTE como escritos em "texto_na_tela".
+- "visual": apenas uma sugestão opcional (o vídeo usa fundo gráfico da marca).
+- Cena 1: gancho nos 2 primeiros segundos. Última cena: fechamento com CTA ("Salve" e "Envie para quem vende a prazo"; nos posts de ponte SPC, "Comente CRÉDITO").
+- Uma ideia só por vídeo. Deixe "slides" vazio.
 
 LEGENDA E EXTRAS
 - "legenda": gancho, 3 a 4 linhas e CTA, em português do Brasil, com emojis com moderação. "hashtags": no máximo 5. "comentario_fixado": uma pergunta que gere resposta. "stories": 3 sugestões (divulgação do post, enquete, caixa de perguntas).
