@@ -1,0 +1,93 @@
+{
+  "formato": "Reel",
+  "editoria": "Varejo",
+  "slides": [],
+  "roteiro_reel": [
+    {
+      "tempo": "0-3s",
+      "fala": "Dezembro começou. Antes de vender a prazo, confira estas cinco contas.",
+      "texto_na_tela": "Dezembro começou: confira 5 contas",
+      "destaque": [
+        "Dezembro começou"
+      ],
+      "visual": "Fundo animado da marca com contagem de 1 a 5"
+    },
+    {
+      "tempo": "3-10s",
+      "fala": "Primeira: o cadastro do cliente. Nome, documento e contato atualizados evitam erro na cobrança.",
+      "texto_na_tela": "1. Cadastro do cliente atualizado",
+      "destaque": [
+        "Cadastro do cliente"
+      ],
+      "visual": "Ícone de ficha cadastral"
+    },
+    {
+      "tempo": "10-17s",
+      "fala": "Segunda: o histórico de pagamentos. Atrasos anteriores merecem atenção antes de liberar um novo prazo.",
+      "texto_na_tela": "2. Histórico de pagamentos",
+      "destaque": [
+        "Histórico de pagamentos"
+      ],
+      "visual": "Linha do tempo simples com datas de pagamento"
+    },
+    {
+      "tempo": "17-24s",
+      "fala": "Terceira e quarta: o limite de crédito e o prazo. Defina valores por cliente, e não um padrão para todos.",
+      "texto_na_tela": "3. Limite e 4. Prazo por cliente",
+      "destaque": [
+        "Prazo por cliente"
+      ],
+      "visual": "Dois cartões lado a lado com limites diferentes"
+    },
+    {
+      "tempo": "24-31s",
+      "fala": "Quinta: o contas a receber em atraso. Quanto mais cedo você cobra, menor tende a ser o prejuízo.",
+      "texto_na_tela": "5. Contas em atraso",
+      "destaque": [
+        "Contas em atraso"
+      ],
+      "visual": "Lista de títulos com status em atraso"
+    },
+    {
+      "tempo": "31-36s",
+      "fala": "Salve este post e envie para quem vende a prazo.",
+      "texto_na_tela": "Salve e envie para quem vende a prazo",
+      "destaque": [
+        "Envie para quem vende a prazo"
+      ],
+      "visual": "Logo do @radarcreditob2b e seta para o botão de salvar"
+    }
+  ],
+  "legenda": "Vender a prazo exige cuidado desde o primeiro pedido. 📋\n\nAntes de liberar um novo prazo, confira o cadastro, o histórico de pagamentos, o limite, as condições de prazo e os títulos em atraso.\n\nCada item ajuda a reduzir o risco, mas nenhuma conferência elimina o risco de inadimplência.\n\nSalve este post e envie para quem vende a prazo.",
+  "hashtags": [
+    "#Varejo",
+    "#GestãoFinanceira",
+    "#PequenosNegócios",
+    "#Inadimplência",
+    "#RadarCrédito"
+  ],
+  "comentario_fixado": "Qual dessas cinco contas a sua empresa costuma deixar para depois?",
+  "stories": [
+    {
+      "tipo": "divulgação do post",
+      "texto": "Acabou de sair no Radar Crédito: 5 contas para conferir antes de vender a prazo. Confira no reel."
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Pergunta: você confere o histórico do cliente antes de liberar prazo? Opções: Sempre / Às vezes / Não"
+    },
+    {
+      "tipo": "caixa de perguntas",
+      "texto": "Qual dúvida você tem sobre limite e prazo para clientes? Responderemos nos próximos posts."
+    }
+  ],
+  "fontes": [],
+  "alertas": [
+    "fontes_vazias: a pauta não trouxe fontes; o conteúdo é educativo e não usa dados estatísticos",
+    "precisa_dado: se a equipe quiser incluir índice de inadimplência, prazo médio ou dado do período, é preciso fonte com link e data",
+    "contexto_spc_vazio: o post não menciona o SPC Brasil; não é post de ponte e não deve receber CTA 'COMENTE: CRÉDITO'",
+    "tom: as sugestões reduzem o risco, mas não garantem pagamento; revisar a legenda e a fala para manter esse entendimento",
+    "data: a pauta indica 01/12/2026 como data de hoje; confirmar que o tema segue atual na data de publicação"
+  ],
+  "aprovacao_necessaria": true
+}
