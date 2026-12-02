@@ -1,0 +1,94 @@
+{
+  "formato": "Carrossel",
+  "editoria": "Crédito",
+  "slides": [
+    {
+      "n": 1,
+      "funcao": "capa",
+      "titulo": "Score: o que ele diz sobre seu cliente e o que não diz",
+      "destaque": [
+        "o que não diz"
+      ],
+      "apoio": "Uma nota de crédito parece simples, mas mostra só uma parte da história. Veja o que ela revela e o que deixa de fora."
+    },
+    {
+      "n": 2,
+      "funcao": "contexto",
+      "titulo": "Score é uma nota que resume o comportamento de pagamento",
+      "destaque": [
+        "comportamento de pagamento"
+      ],
+      "apoio": "Ele é uma pontuação usada para estimar o risco de um cliente pagar em dia. É um dado da análise, não uma decisão pronta."
+    },
+    {
+      "n": 3,
+      "funcao": "ponto",
+      "titulo": "1. Ele olha o histórico de pagamentos",
+      "destaque": [
+        "histórico de pagamentos"
+      ],
+      "apoio": "Pagamentos em dia e atrasos entram na análise. Registros mais recentes ajudam a entender o momento atual do cliente."
+    },
+    {
+      "n": 4,
+      "funcao": "ponto",
+      "titulo": "2. Ele não mostra se o cliente tem caixa hoje",
+      "destaque": [
+        "não mostra se o cliente tem caixa hoje"
+      ],
+      "apoio": "Uma nota alta não prova capacidade de pagamento atual. Renda, faturamento e fluxo de caixa precisam ser avaliados à parte."
+    },
+    {
+      "n": 5,
+      "funcao": "ponto",
+      "titulo": "3. Ele muda com o tempo",
+      "destaque": [
+        "Ele muda com o tempo"
+      ],
+      "apoio": "Dívidas quitadas e novos pagamentos alteram o quadro. Por isso, vale consultar de novo antes de vendas a prazo mais altas."
+    },
+    {
+      "n": 6,
+      "funcao": "resumo",
+      "titulo": "Como usar o score na prática",
+      "destaque": [
+        "Como usar o score"
+      ],
+      "apoio": "✔ Use como um dos sinais ✔ Combine com cadastro e histórico ✔ Defina regras claras de crédito ✔ Reconsulte em vendas grandes"
+    },
+    {
+      "n": 7,
+      "funcao": "cta",
+      "titulo": "Salve este post para consultar quando precisar",
+      "destaque": [
+        "Salve este post"
+      ],
+      "apoio": "Envie para quem vende a prazo na sua empresa. A consulta ajuda a reduzir o risco, mas não elimina a inadimplência.",
+      "botao": "SALVE ESTE POST"
+    }
+  ],
+  "roteiro_reel": null,
+  "legenda": "Nota de crédito parece simples, mas diz pouco sozinha. 📊\n\nO score mostra padrões de pagamento, não a capacidade de pagar hoje. Use como um dos sinais da análise, junto com cadastro e histórico.\n\nNo carrossel, veja o que ele revela e o que deixa de fora.\n\nSalve este post e envie para quem vende a prazo na sua empresa. 👇",
+  "hashtags": [
+    "#crédito",
+    "#inadimplência",
+    "#vendaaprazo",
+    "#gestãofinanceira",
+    "#pequenasempresas"
+  ],
+  "comentario_fixado": "Na sua empresa, quem decide uma venda a prazo olha só a nota de crédito ou também o histórico do cliente?",
+  "stories": [
+    "Divulgação: 'Score: o que ele diz sobre seu cliente e o que não diz. Confira no carrossel.' com link ou marcação do post.",
+    "Enquete: 'Você confere o score antes de vender a prazo?' com as opções 'Sempre', 'Às vezes' e 'Nunca'.",
+    "Caixa de perguntas: 'Qual dúvida você tem sobre análise de crédito para vendas a prazo?'"
+  ],
+  "fontes": [],
+  "alertas": [
+    "precisa_dado: o conteúdo é educativo e não traz números. Se a equipe incluir algum percentual ou prazo, é preciso fonte com link e data.",
+    "Sem fontes: validar a definição de score e as afirmações dos slides 3 a 5 com material de referência antes da publicação.",
+    "contexto_spc vazio: o SPC Brasil não é citado no conteúdo. Se a equipe quiser mencionar o serviço, usar apenas descrição genérica até haver contexto aprovado.",
+    "Ponte para o serviço: a CTA atual é de salvamento. Para post de ponte SPC, trocar o botão por 'COMENTE: CRÉDITO' após aprovação da CDL Guarulhos e do SPC Brasil.",
+    "Revisar o slide 5: a frase sobre dívidas quitadas e novos pagamentos é genérica e deve ser confirmada antes de publicar."
+  ],
+  "aprovacao_necessaria": true
+}
