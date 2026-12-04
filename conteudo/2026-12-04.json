@@ -1,0 +1,102 @@
+{
+  "formato": "carrossel",
+  "editoria": "Crédito",
+  "slides": [
+    {
+      "n": 1,
+      "funcao": "capa",
+      "titulo": "Vender a prazo sem consultar? Veja o que checar antes",
+      "destaque": [
+        "Vender a prazo"
+      ],
+      "apoio": "Antes de liberar o pedido, alguns cuidados ajudam a reduzir o risco de atraso no recebimento."
+    },
+    {
+      "n": 2,
+      "funcao": "contexto",
+      "titulo": "Por que consultar CPF e CNPJ antes de vender a prazo",
+      "destaque": [
+        "consultar CPF e CNPJ"
+      ],
+      "apoio": "A consulta traz mais informação para decidir sobre prazo, limite e forma de pagamento. A decisão fica menos baseada em suposição."
+    },
+    {
+      "n": 3,
+      "funcao": "ponto",
+      "titulo": "1. Confirme os dados cadastrais do cliente",
+      "destaque": [
+        "Confirme os dados cadastrais"
+      ],
+      "apoio": "Nome, CPF ou CNPJ e endereço precisam bater com os documentos. Erro de cadastro atrapalha a consulta e a cobrança."
+    },
+    {
+      "n": 4,
+      "funcao": "ponto",
+      "titulo": "2. Faça a consulta antes de fechar a venda",
+      "destaque": [
+        "Faça a consulta antes"
+      ],
+      "apoio": "Consulte no momento do pedido, e não depois da entrega. Assim você decide o prazo com a informação em mãos."
+    },
+    {
+      "n": 5,
+      "funcao": "ponto",
+      "titulo": "3. Defina critérios claros para cada perfil",
+      "destaque": [
+        "Defina critérios claros"
+      ],
+      "apoio": "Separe regras por faixa de risco, como venda à vista, prazo curto ou entrada. Critérios iguais evitam decisões diferentes para casos parecidos."
+    },
+    {
+      "n": 6,
+      "funcao": "ponto",
+      "titulo": "4. A consulta reduz o risco, mas não o elimina",
+      "destaque": [
+        "reduz o risco"
+      ],
+      "apoio": "Mesmo com análise, pode haver atraso. Combine contrato, cobrança e acompanhamento dos recebíveis desde o início."
+    },
+    {
+      "n": 7,
+      "funcao": "resumo",
+      "titulo": "Resumo: o que checar antes de vender a prazo",
+      "destaque": [
+        "vender a prazo"
+      ],
+      "apoio": "✔ Confirme os dados ✔ Consulte antes de fechar ✔ Defina critérios ✔ Acompanhe os recebíveis"
+    },
+    {
+      "n": 8,
+      "funcao": "cta",
+      "titulo": "Quer saber como funciona a análise de crédito?",
+      "destaque": [
+        "análise de crédito"
+      ],
+      "apoio": "Comente CRÉDITO para saber mais sobre o serviço. Salve este post e envie para quem vende a prazo.",
+      "botao": "COMENTE: CRÉDITO"
+    }
+  ],
+  "roteiro_reel": null,
+  "legenda": "Vender a prazo exige cuidado. Antes de liberar o pedido, vale checar alguns pontos.\n\nConfirme os dados cadastrais, faça a consulta antes de fechar a venda e defina critérios claros para cada perfil de cliente.\n\nLembre: a consulta reduz o risco, mas não o elimina. Acompanhe os recebíveis de perto.\n\nComente CRÉDITO para saber mais sobre a análise de crédito. Salve este post e envie para quem vende a prazo. 📊",
+  "hashtags": [
+    "#crédito",
+    "#inadimplência",
+    "#vendaaprazo",
+    "#pequenosnegócios",
+    "#CDLGuarulhos"
+  ],
+  "comentario_fixado": "Qual é a sua regra para liberar venda a prazo hoje: consulta em todos os pedidos ou só em alguns casos?",
+  "stories": [
+    "Divulgação: publique o carrossel com a frase 'Vender a prazo sem consultar? Veja o que checar antes' e link para o post.",
+    "Enquete: 'Você consulta CPF ou CNPJ antes de vender a prazo?' com as opções 'Sempre', 'Às vezes' e 'Nunca'.",
+    "Caixa de perguntas: 'Qual dúvida você tem sobre análise de crédito para vendas a prazo?'"
+  ],
+  "fontes": [],
+  "alertas": [
+    "precisa_dado: a pauta não trouxe fontes nem números. O carrossel não usa estatísticas. Se quiser incluir dado, inserir com link e data antes da publicação.",
+    "contexto_spc vazio: a descrição do serviço é genérica (análise de crédito). Não há funcionalidades, preços ou condições. Validar com SPC Brasil antes de publicar.",
+    "Ponte SPC: aprovação necessária da CDL Guarulhos e do SPC Brasil antes da publicação e do uso da chamada 'COMENTE: CRÉDITO'.",
+    "Data de hoje 04/12/2026: o conteúdo é atemporal e não cita fatos recentes. Conferir se a pauta ainda é atual no momento da publicação."
+  ],
+  "aprovacao_necessaria": true
+}
