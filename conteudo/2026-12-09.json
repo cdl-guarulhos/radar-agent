@@ -1,0 +1,103 @@
+{
+  "formato": "Carrossel",
+  "editoria": "Crédito",
+  "slides": [
+    {
+      "n": 1,
+      "funcao": "capa",
+      "titulo": "Cobrança sem constrangimento: 4 passos para receber de quem atrasou",
+      "destaque": [
+        "4 passos"
+      ],
+      "apoio": "Como cobrar com firmeza e respeito, sem perder o cliente. Arraste para ver o passo a passo."
+    },
+    {
+      "n": 2,
+      "funcao": "contexto",
+      "titulo": "Atraso faz parte da venda a prazo. O que muda é a forma de cobrar",
+      "destaque": [
+        "forma de cobrar"
+      ],
+      "apoio": "Uma cobrança clara e organizada protege o caixa e preserva a relação com o cliente. Quanto mais cedo você agir, mais simples costuma ser a conversa."
+    },
+    {
+      "n": 3,
+      "funcao": "ponto",
+      "titulo": "1. Combine prazo e forma de pagamento por escrito",
+      "destaque": [
+        "por escrito"
+      ],
+      "apoio": "Contrato, pedido ou proposta com data de vencimento, valor e forma de pagamento evitam dúvidas depois. O que está registrado facilita qualquer cobrança."
+    },
+    {
+      "n": 4,
+      "funcao": "ponto",
+      "titulo": "2. Envie lembretes antes e no dia do vencimento",
+      "destaque": [
+        "antes e no dia do vencimento"
+      ],
+      "apoio": "Um aviso simples e educado antes da data já resolve muitos atrasos. Use mensagem objetiva, com valor, vencimento e canal para pagamento."
+    },
+    {
+      "n": 5,
+      "funcao": "ponto",
+      "titulo": "3. Use canal formal e tom neutro, sem ameaças",
+      "destaque": [
+        "tom neutro"
+      ],
+      "apoio": "Prefira canais registrados, como e-mail ou boleto com comprovante. Evite exposição pública, constrangimento ou ameaças. Isso protege sua empresa."
+    },
+    {
+      "n": 6,
+      "funcao": "ponto",
+      "titulo": "4. Negocie com opções claras e registre tudo",
+      "destaque": [
+        "registre tudo"
+      ],
+      "apoio": "Ofereça alternativas objetivas, como parcelamento com condições definidas. Anote acordos, datas e valores. Um registro completo evita novos conflitos."
+    },
+    {
+      "n": 7,
+      "funcao": "resumo",
+      "titulo": "Resumo: os 4 passos para cobrar com segurança",
+      "destaque": [
+        "4 passos"
+      ],
+      "apoio": "✔ Combinar por escrito ✔ Lembrar antes do vencimento ✔ Tom neutro e canal formal ✔ Negociar e registrar"
+    },
+    {
+      "n": 8,
+      "funcao": "cta",
+      "titulo": "Salve este post para consultar na próxima cobrança",
+      "destaque": [
+        "Salve este post"
+      ],
+      "apoio": "Envie para quem vende a prazo na sua empresa. Acompanhe o @radarcreditob2b para mais notícias de crédito e inadimplência.",
+      "botao": "SALVE ESTE POST"
+    }
+  ],
+  "roteiro_reel": null,
+  "legenda": "Cobrar não precisa ser constrangedor. 📋 Veja 4 passos para receber de quem atrasou, com firmeza e respeito.\n\nCombine prazo e pagamento por escrito. Lembre o cliente antes do vencimento. Use canal formal e tom neutro. Negocie com opções claras e registre tudo.\n\nSalve este post e envie para quem vende a prazo. 💼",
+  "hashtags": [
+    "#cobrança",
+    "#inadimplência",
+    "#gestãofinanceira",
+    "#pequenasempresas",
+    "#crédito"
+  ],
+  "comentario_fixado": "Qual desses passos sua empresa ainda não aplica na cobrança? Conte nos comentários.",
+  "stories": [
+    "Divulgação: poste o carrossel com a frase 'Cobrar com respeito também protege seu caixa. Arraste e salve.'",
+    "Enquete: 'Você já tem prazo de pagamento escrito nos seus contratos?' (Sim / Ainda não)",
+    "Caixa de perguntas: 'Qual é sua maior dificuldade para cobrar clientes que atrasam?'"
+  ],
+  "fontes": [],
+  "alertas": [
+    "fontes_vazias: a pauta não trouxe fontes; o conteúdo é educativo e não contém dados, estatísticas ou leis. Qualquer dado ou referência legal adicionada depois precisa de fonte com link e data.",
+    "tema_sensivel: cobrança de clientes. Revisar o tom para não sugerir exposição, constrangimento ou ameaças.",
+    "contexto_spc vazio: o post não cita o SPC Brasil nem seus serviços. Se o time quiser uma ponte para o serviço de análise de crédito, o CTA e o texto precisam de aprovação da CDL/SPC e do texto oficial do serviço.",
+    "Conferir se a orientação sobre canais e registros está alinhada às práticas do time jurídico ou do financeiro da empresa antes de publicar.",
+    "Revisar a data de publicação (09/12/2026) e os conteúdos sazonais citados, se houver."
+  ],
+  "aprovacao_necessaria": true
+}
