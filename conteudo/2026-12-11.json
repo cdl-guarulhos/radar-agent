@@ -1,0 +1,103 @@
+{
+  "formato": "Carrossel",
+  "editoria": "Crédito",
+  "slides": [
+    {
+      "n": 1,
+      "funcao": "capa",
+      "titulo": "Vender a prazo sem consultar crédito? Veja o risco",
+      "destaque": [
+        "sem consultar crédito"
+      ],
+      "apoio": "Veja o antes e o depois da consulta e o que muda na sua venda a prazo."
+    },
+    {
+      "n": 2,
+      "funcao": "contexto",
+      "titulo": "Antes da consulta, você decide no escuro",
+      "destaque": [
+        "no escuro"
+      ],
+      "apoio": "Sem informação sobre o histórico do cliente, a venda a prazo vira aposta. Quem vende faturado precisa de critério antes de liberar o crédito."
+    },
+    {
+      "n": 3,
+      "funcao": "ponto",
+      "titulo": "1. Antes: a decisão se apoia na intuição",
+      "destaque": [
+        "na intuição"
+      ],
+      "apoio": "Limite e prazo costumam ser definidos pela confiança, pela pressa ou pelo hábito. Isso aumenta a chance de surpresa na cobrança."
+    },
+    {
+      "n": 4,
+      "funcao": "ponto",
+      "titulo": "2. Depois: você tem um dado para comparar",
+      "destaque": [
+        "um dado para comparar"
+      ],
+      "apoio": "Com a consulta, a análise de crédito traz informações para apoiar a decisão. Você compara o pedido com o perfil antes de liberar a venda."
+    },
+    {
+      "n": 5,
+      "funcao": "ponto",
+      "titulo": "3. O que a consulta faz e o que não faz",
+      "destaque": [
+        "o que não faz"
+      ],
+      "apoio": "Ela ajuda a reduzir o risco. Não elimina a inadimplência e não substitui regras internas nem cobrança em dia."
+    },
+    {
+      "n": 6,
+      "funcao": "ponto",
+      "titulo": "4. Defina uma regra simples para o seu negócio",
+      "destaque": [
+        "uma regra simples"
+      ],
+      "apoio": "Exemplo: limites por faixa de valor e revisão para pedidos acima do teto. Escreva a regra e aplique para toda a equipe de vendas."
+    },
+    {
+      "n": 7,
+      "funcao": "resumo",
+      "titulo": "Resumo: o que muda na prática",
+      "destaque": [
+        "o que muda na prática"
+      ],
+      "apoio": "✔ Decisão com informação ✔ Menos aposta na venda a prazo ✔ Regra escrita para toda a equipe"
+    },
+    {
+      "n": 8,
+      "funcao": "cta",
+      "titulo": "Quer vender a prazo com mais segurança?",
+      "destaque": [
+        "mais segurança"
+      ],
+      "apoio": "Comente CRÉDITO para saber mais sobre a análise de crédito do SPC Brasil. Salve este post e envie para quem vende a prazo.",
+      "botao": "COMENTE: CRÉDITO"
+    }
+  ],
+  "roteiro_reel": null,
+  "legenda": "Vender a prazo sem informação é apostar. Antes ou depois da consulta, a decisão muda. 🔍\n\nA análise de crédito ajuda a reduzir o risco, mas não elimina a inadimplência. Arraste o carrossel e veja o antes e o depois.\n\nSalve este post e envie para quem vende a prazo. Comente CRÉDITO para saber mais.",
+  "hashtags": [
+    "#crédito",
+    "#vendaaprazo",
+    "#inadimplência",
+    "#pequenosnegocios",
+    "#CDLGuarulhos"
+  ],
+  "comentario_fixado": "Como sua empresa decide hoje o limite para uma venda a prazo?",
+  "stories": [
+    "Novo carrossel no feed: antes e depois de consultar crédito. Arraste e salve.",
+    "Enquete: você consulta o cliente antes de vender a prazo? Sim / Às vezes / Não",
+    "Caixa de perguntas: qual dúvida você tem sobre venda a prazo? Responda aqui."
+  ],
+  "fontes": [],
+  "alertas": [
+    "precisa_dado: o conteúdo não traz números nem estatísticas, pois a pauta não trouxe fontes. Se algum dado for incluído depois, deve ter fonte com link e data.",
+    "contexto_spc vazio: a menção ao SPC Brasil foi feita de forma genérica, como serviço de análise de crédito. Não há funcionalidades, preços ou condições. Validar com CDL/SPC antes de publicar.",
+    "tema de ponte SPC: a chamada para comentar CRÉDITO depende de aprovação da CDL Guarulhos e do SPC Brasil.",
+    "Frases sobre 'redução de risco' devem ser mantidas. Não usar termos que prometam pagamento garantido ou ausência de inadimplência.",
+    "Exemplo de regra no slide 6 é ilustrativo. Validar se a CDL quer apresentá-lo como sugestão ou remover."
+  ],
+  "aprovacao_necessaria": true
+}
