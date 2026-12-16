@@ -1,0 +1,112 @@
+{
+  "formato": "carrossel",
+  "editoria": "Varejo",
+  "slides": [
+    {
+      "n": 1,
+      "funcao": "capa",
+      "titulo": "5 checagens antes de vender a prazo no Natal",
+      "destaque": [
+        "5 checagens"
+      ],
+      "apoio": "Vender a prazo na correria de fim de ano pede cuidado extra. Veja o checklist do lojista."
+    },
+    {
+      "n": 2,
+      "funcao": "contexto",
+      "titulo": "Na correria de fim de ano, a venda a prazo pede cuidado extra",
+      "destaque": [
+        "cuidado extra"
+      ],
+      "apoio": "Muitas vendas acontecem rápido. Um checklist simples ajuda a decidir com calma, sem travar o atendimento da loja."
+    },
+    {
+      "n": 3,
+      "funcao": "ponto",
+      "titulo": "1. Consulte o cliente antes de aprovar a venda a prazo",
+      "destaque": [
+        "Consulte o cliente"
+      ],
+      "apoio": "Faça a análise de crédito antes de liberar o parcelamento. A consulta ajuda a reduzir o risco, mas não elimina a inadimplência."
+    },
+    {
+      "n": 4,
+      "funcao": "ponto",
+      "titulo": "2. Defina um limite de compra para cada cliente",
+      "destaque": [
+        "limite de compra"
+      ],
+      "apoio": "Estabeleça um teto conforme o perfil e o histórico. Use regras claras e iguais para todos os clientes."
+    },
+    {
+      "n": 5,
+      "funcao": "ponto",
+      "titulo": "3. Deixe as condições da venda por escrito",
+      "destaque": [
+        "condições da venda"
+      ],
+      "apoio": "Valor total, número de parcelas, juros e datas de vencimento devem estar claros e confirmados pelo cliente."
+    },
+    {
+      "n": 6,
+      "funcao": "ponto",
+      "titulo": "4. Confira os dados cadastrais antes de fechar",
+      "destaque": [
+        "dados cadastrais"
+      ],
+      "apoio": "Confirme nome, documento e endereço. Dados errados atrapalham a cobrança depois."
+    },
+    {
+      "n": 7,
+      "funcao": "ponto",
+      "titulo": "5. Cobre logo no primeiro atraso",
+      "destaque": [
+        "primeiro atraso"
+      ],
+      "apoio": "Entre em contato assim que a parcela atrasar. Quanto antes a conversa, mais fácil combinar uma solução."
+    },
+    {
+      "n": 8,
+      "funcao": "resumo",
+      "titulo": "Resumo do checklist para o fim do ano",
+      "destaque": [
+        "fim do ano"
+      ],
+      "apoio": "✔ Análise antes da venda ✔ Limite por cliente ✔ Condições por escrito ✔ Cadastro conferido ✔ Cobrança no primeiro atraso"
+    },
+    {
+      "n": 9,
+      "funcao": "cta",
+      "titulo": "Salve este checklist antes da correria de dezembro",
+      "destaque": [
+        "Salve"
+      ],
+      "apoio": "Envie para quem vende a prazo na sua loja e na sua equipe de vendas.",
+      "botao": "SALVE ESTE POST"
+    }
+  ],
+  "roteiro_reel": null,
+  "legenda": "Vender a prazo no fim do ano exige cuidado extra. 🎄\n\nSeparamos 5 checagens que ajudam o lojista a decidir com mais segurança: análise antes da venda, limite por cliente, condições por escrito, cadastro conferido e cobrança no primeiro atraso.\n\nLembrete: nenhuma checagem elimina o risco de inadimplência, mas todas ajudam a reduzir.\n\nSalve o post e envie para quem vende a prazo na sua equipe.",
+  "hashtags": [
+    "#Varejo",
+    "#VendaAPrazo",
+    "#Lojista",
+    "#Natal",
+    "#CDLGuarulhos"
+  ],
+  "comentario_fixado": "Qual dessas 5 checagens a sua loja ainda não faz antes de vender a prazo?",
+  "stories": [
+    "Divulgação: poste o slide 1 do carrossel com o link do post e a frase 'Você confere essas 5 checagens antes de vender a prazo?'",
+    "Enquete: 'Sua loja faz análise de crédito antes de vender a prazo?' com as opções 'Sempre', 'Às vezes' e 'Ainda não'",
+    "Caixa de perguntas: 'Qual é a maior dúvida da sua equipe sobre venda a prazo no fim do ano?'"
+  ],
+  "fontes": [],
+  "alertas": [
+    "precisa_dado: o conteúdo é orientação geral de boas práticas e não usa números, estatísticas ou datas de fontes; nenhuma fonte foi fornecida.",
+    "contexto_spc vazio: o post não descreve funcionalidades, preços ou condições do SPC Brasil; a menção ao serviço deve ser aprovada antes de publicar.",
+    "Post de ponte para o SPC: o CTA atual é 'SALVE ESTE POST'. Se o objetivo for levar à análise de crédito do SPC Brasil, a CDL/SPC deve aprovar a troca para 'COMENTE: CRÉDITO'.",
+    "Verificar se as orientações de cobrança e de análise de crédito estão de acordo com as práticas da CDL Guarulhos antes da publicação.",
+    "Revisar o tom do slide 3 e da legenda para não sugerir garantia de pagamento."
+  ],
+  "aprovacao_necessaria": true
+}
