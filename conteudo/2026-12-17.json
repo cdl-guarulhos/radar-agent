@@ -1,0 +1,84 @@
+{
+  "formato": "Reel",
+  "editoria": "Crédito",
+  "slides": [],
+  "roteiro_reel": [
+    {
+      "tempo": "0:00-0:03",
+      "fala": "Consultar o crédito de um cliente envolve dados pessoais. Por isso, a LGPD entra na conversa.",
+      "texto_na_tela": "Consulta de crédito e LGPD",
+      "destaque": [
+        "LGPD"
+      ],
+      "visual": "Ícone de cadeado sobre um formulário de cadastro, com transição suave para o título."
+    },
+    {
+      "tempo": "0:03-0:10",
+      "fala": "Na prática, a consulta precisa ter um motivo claro, como avaliar uma venda a prazo.",
+      "texto_na_tela": "1. Consulta com motivo claro",
+      "destaque": [
+        "motivo claro"
+      ],
+      "visual": "Mão preenchendo um pedido de venda a prazo."
+    },
+    {
+      "tempo": "0:10-0:17",
+      "fala": "Peça só as informações necessárias e guarde tudo com cuidado e segurança.",
+      "texto_na_tela": "2. Use só o necessário",
+      "destaque": [
+        "só o necessário"
+      ],
+      "visual": "Pasta de documentos sendo fechada e guardada em gaveta."
+    },
+    {
+      "tempo": "0:17-0:24",
+      "fala": "Consultar crédito ajuda a reduzir risco. Não elimina a inadimplência, então a decisão continua sendo sua.",
+      "texto_na_tela": "Consulta reduz risco, não elimina",
+      "destaque": [
+        "reduz risco"
+      ],
+      "visual": "Balança equilibrando um gráfico de barras e um cartão de venda a prazo."
+    },
+    {
+      "tempo": "0:24-0:30",
+      "fala": "Salve este vídeo e envie para quem vende a prazo.",
+      "texto_na_tela": "Salve e envie para quem vende a prazo",
+      "destaque": [
+        "Salve"
+      ],
+      "visual": "Botão de salvar animado e seta apontando para o ícone de envio."
+    }
+  ],
+  "legenda": "Antes de consultar o crédito de um cliente, você está lidando com dados pessoais. A LGPD trata disso, e vale entender o básico antes de vender a prazo. 📌\n\nA consulta precisa ter um motivo claro, pedir só o necessário e ser guardada com cuidado.\n\nLembre-se: consultar crédito ajuda a reduzir risco, mas não elimina a inadimplência. A decisão final continua sendo sua.\n\nSalve este post e envie para quem vende a prazo.",
+  "hashtags": [
+    "#LGPD",
+    "#VendaAPrazo",
+    "#Crédito",
+    "#GestãoFinanceira",
+    "#RadarCréditoB2B"
+  ],
+  "comentario_fixado": "Na sua empresa, quem define hoje o que é necessário pedir para aprovar uma venda a prazo?",
+  "stories": [
+    {
+      "tipo": "divulgação",
+      "texto": "Novo Reel no ar: LGPD e consulta de crédito em 30 segundos. Veja e salve."
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Sua empresa já revisou o que pede no cadastro de clientes? Sim / Ainda não"
+    },
+    {
+      "tipo": "caixa de perguntas",
+      "texto": "Qual dúvida você tem sobre LGPD e venda a prazo? Responda aqui que podemos abordar em um próximo post."
+    }
+  ],
+  "fontes": [],
+  "alertas": [
+    "fontes_vazias: a pauta não trouxe fontes. Antes de publicar, confirmar o texto da Lei nº 13.709/2018 (LGPD) e as referências de finalidade e necessidade no site oficial.",
+    "revisao_juridica: as orientações de 'motivo claro' e 'só o necessário' são boas práticas gerais. Validar com jurídico ou com a CDL Guarulhos antes de publicar como orientação legal.",
+    "contexto_spc_vazio: nenhuma menção ao SPC Brasil foi feita, pois não há contexto_spc. Se a equipe quiser conectar o tema ao serviço, precisa de texto aprovado pela CDL/SPC.",
+    "sem_dados_numericos: o roteiro não usa números, estatísticas ou datas. Não acrescentar dados sem fonte.",
+    "tema_sensivel: envolve dados pessoais e proteção de dados. Revisar o tom para não sugerir que a consulta garante pagamento."
+  ],
+  "aprovacao_necessaria": true
+}
