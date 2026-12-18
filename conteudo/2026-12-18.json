@@ -1,0 +1,112 @@
+{
+  "formato": "Carrossel",
+  "editoria": "Crédito",
+  "slides": [
+    {
+      "n": 1,
+      "funcao": "capa",
+      "titulo": "Vende a prazo? Veja 5 passos para começar a consultar clientes",
+      "destaque": [
+        "5 passos"
+      ],
+      "apoio": "Um guia rápido para donos e equipes de financeiro e vendas que trabalham com venda a prazo ou faturado."
+    },
+    {
+      "n": 2,
+      "funcao": "contexto",
+      "titulo": "Antes de vender a prazo, você precisa de uma regra clara",
+      "destaque": [
+        "regra clara"
+      ],
+      "apoio": "Vender sem critério aumenta o risco de inadimplência. A consulta de crédito ajuda a decidir melhor, mas não elimina o risco de o cliente não pagar."
+    },
+    {
+      "n": 3,
+      "funcao": "ponto",
+      "titulo": "1. Defina o que é venda a prazo na sua empresa",
+      "destaque": [
+        "venda a prazo"
+      ],
+      "apoio": "Diga quais produtos, valores e prazos aceitam parcelamento ou faturamento. Isso define quando a consulta deve acontecer."
+    },
+    {
+      "n": 4,
+      "funcao": "ponto",
+      "titulo": "2. Reúna os dados do cliente de forma correta",
+      "destaque": [
+        "dados do cliente"
+      ],
+      "apoio": "Use apenas os dados necessários para a análise e siga a política de privacidade da sua empresa. Confirme as regras com seu jurídico."
+    },
+    {
+      "n": 5,
+      "funcao": "ponto",
+      "titulo": "3. Faça a consulta antes de liberar o crédito",
+      "destaque": [
+        "antes de liberar o crédito"
+      ],
+      "apoio": "Consulte o cliente no serviço de análise de crédito do SPC Brasil antes de confirmar a venda a prazo. Registre a data e o resultado."
+    },
+    {
+      "n": 6,
+      "funcao": "ponto",
+      "titulo": "4. Defina limite e prazo por perfil de cliente",
+      "destaque": [
+        "limite e prazo"
+      ],
+      "apoio": "Um cliente com histórico positivo pode ter condições diferentes de um cliente novo. Ajuste limite e prazo conforme a sua política."
+    },
+    {
+      "n": 7,
+      "funcao": "ponto",
+      "titulo": "5. Revise a regra com a equipe de vendas e financeiro",
+      "destaque": [
+        "equipe de vendas e financeiro"
+      ],
+      "apoio": "Acompanhe a inadimplência e ajuste os critérios junto com vendas e financeiro. Documentar a regra evita decisões diferentes para cada venda."
+    },
+    {
+      "n": 8,
+      "funcao": "resumo",
+      "titulo": "Resumo: o que levar para começar",
+      "destaque": [
+        "Resumo"
+      ],
+      "apoio": "✔ Defina o que é venda a prazo ✔ Reúna os dados necessários ✔ Consulte antes de liberar ✔ Revise a regra com a equipe"
+    },
+    {
+      "n": 9,
+      "funcao": "cta",
+      "titulo": "Quer saber mais sobre a análise de crédito do SPC Brasil?",
+      "destaque": [
+        "análise de crédito"
+      ],
+      "apoio": "Salve este post e envie para quem vende a prazo. Comente CRÉDITO para saber mais sobre o serviço.",
+      "botao": "COMENTE: CRÉDITO"
+    }
+  ],
+  "roteiro_reel": null,
+  "legenda": "Vender a prazo sem regra clara aumenta o risco. 📋 Neste guia, você vê 5 passos para organizar a análise antes de liberar o crédito, do critério de venda à revisão com a equipe. Lembre: a consulta ajuda a decidir melhor, mas não elimina o risco de inadimplência. Salve este post e envie para quem vende a prazo. Comente CRÉDITO para saber mais sobre o serviço do SPC Brasil.",
+  "hashtags": [
+    "#crédito",
+    "#inadimplência",
+    "#vendaaprazo",
+    "#gestaofinanceira",
+    "#pequenasempresas"
+  ],
+  "comentario_fixado": "Como sua empresa define hoje quem pode comprar a prazo? Conta nos comentários.",
+  "stories": [
+    "Divulgação: poste o carrossel com o texto 'Vende a prazo? Veja 5 passos para começar a consultar clientes' e o link do post.",
+    "Enquete: 'Sua empresa tem regra escrita para venda a prazo?' com as opções 'Sim' e 'Não'.",
+    "Caixa de perguntas: 'Qual dúvida você tem sobre consultar clientes antes de vender a prazo?'"
+  ],
+  "fontes": [],
+  "alertas": [
+    "contexto_spc vazio: a menção ao SPC Brasil foi feita de forma genérica, como serviço de análise de crédito, sem funcionalidades, preços ou condições. Validar com a CDL/SPC antes da publicação.",
+    "Ponte SPC: o CTA 'Comente CRÉDITO' depende de aprovação da CDL Guarulhos e do SPC Brasil.",
+    "Nenhum dado numérico foi usado, e a fontes está vazia. Não incluir estatísticas sem fonte com link e data.",
+    "Tema sensível de LGPD: o slide 4 orienta sobre dados do cliente. Revisar o texto com o jurídico da CDL ou da empresa.",
+    "Recomendação de registrar data e resultado da consulta (slide 5) é orientação prática, não exigência legal. Confirmar se faz sentido para o público."
+  ],
+  "aprovacao_necessaria": true
+}
